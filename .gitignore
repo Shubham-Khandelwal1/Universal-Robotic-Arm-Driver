@@ -42,3 +42,5 @@ fp-info-cache
 sym-lib-table
 *.lck
 #auto_saved_files#
+~$BOM.xlsx
+~$Book1.xlsx
