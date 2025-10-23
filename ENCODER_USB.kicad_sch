@@ -5747,7 +5747,7 @@
 	)
 	(rectangle
 		(start 77.47 16.51)
-		(end 176.53 74.93)
+		(end 173.99 74.93)
 		(stroke
 			(width 0)
 			(type default)
@@ -5979,7 +5979,7 @@
 		(uuid "0007aa5e-4121-4796-bb3b-91d9287c7f34")
 	)
 	(junction
-		(at 167.64 24.13)
+		(at 163.83 45.72)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0121537a-3b20-4f88-96e9-c13efffdc4f1")
@@ -6027,6 +6027,12 @@
 		(uuid "2dd099ef-0bf2-4a20-ac0d-031c60a7fe3d")
 	)
 	(junction
+		(at 139.7 45.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "303d4964-ea66-4459-b676-b5ce95fe261d")
+	)
+	(junction
 		(at 139.7 100.33)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6063,12 +6069,6 @@
 		(uuid "454a02ee-afd1-4cef-91bd-146d20cda333")
 	)
 	(junction
-		(at 148.59 55.88)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "48ada823-baa4-4a8d-a6d0-67284f85ec86")
-	)
-	(junction
 		(at 86.36 24.13)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6087,7 +6087,7 @@
 		(uuid "5e51cffa-83f9-4e9e-b634-3ad7b7872863")
 	)
 	(junction
-		(at 157.48 35.56)
+		(at 153.67 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7a68ad6d-9c43-4773-82b4-20beb00007cf")
@@ -6109,12 +6109,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "91661d7d-4e17-482c-9210-d98e4fc53483")
-	)
-	(junction
-		(at 157.48 67.31)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "92e18b09-e70c-4fdc-8d88-afe2589292ec")
 	)
 	(junction
 		(at 54.61 45.72)
@@ -6159,12 +6153,6 @@
 		(uuid "b9482261-b01f-4ab3-a465-c5f959da538d")
 	)
 	(junction
-		(at 167.64 55.88)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ba02dbf4-68a8-4167-a3d5-8f996af214cf")
-	)
-	(junction
 		(at 97.79 35.56)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6195,7 +6183,7 @@
 		(uuid "d137c6eb-02c8-4f29-b291-e71344e292d4")
 	)
 	(junction
-		(at 146.05 24.13)
+		(at 142.24 45.72)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d4a96684-8c0b-4ac0-ae3e-343606ef9d4b")
@@ -6235,6 +6223,10 @@
 	(no_connect
 		(at 49.53 53.34)
 		(uuid "226a2b86-b359-40bf-b70e-ed860f20ed73")
+	)
+	(no_connect
+		(at 176.53 73.66)
+		(uuid "5aa71a29-5ba4-4d40-be18-234fc589bfd2")
 	)
 	(no_connect
 		(at 154.94 127)
@@ -6300,7 +6292,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 24.13) (xy 146.05 26.67)
+			(xy 142.24 45.72) (xy 142.24 48.26)
 		)
 		(stroke
 			(width 0)
@@ -6330,7 +6322,7 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 24.13) (xy 167.64 24.13)
+			(xy 161.29 45.72) (xy 163.83 45.72)
 		)
 		(stroke
 			(width 0)
@@ -6380,6 +6372,16 @@
 	)
 	(wire
 		(pts
+			(xy 139.7 45.72) (xy 142.24 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c9f068b-4715-456b-8960-17b9757f4c8d")
+	)
+	(wire
+		(pts
 			(xy 275.59 116.84) (xy 274.32 116.84)
 		)
 		(stroke
@@ -6410,7 +6412,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 34.29) (xy 146.05 35.56)
+			(xy 142.24 55.88) (xy 142.24 57.15)
 		)
 		(stroke
 			(width 0)
@@ -6430,7 +6432,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 35.56) (xy 157.48 35.56)
+			(xy 142.24 57.15) (xy 153.67 57.15)
 		)
 		(stroke
 			(width 0)
@@ -6490,6 +6492,16 @@
 	)
 	(wire
 		(pts
+			(xy 135.89 49.53) (xy 139.7 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18b60ca5-fbd9-43a4-b725-2957277aa365")
+	)
+	(wire
+		(pts
 			(xy 118.11 119.38) (xy 119.38 119.38)
 		)
 		(stroke
@@ -6540,16 +6552,6 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 67.31) (xy 157.48 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "21cd0386-e2d2-4f35-8d29-a9bc314ca3df")
-	)
-	(wire
-		(pts
 			(xy 82.55 92.71) (xy 77.47 92.71)
 		)
 		(stroke
@@ -6560,7 +6562,7 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 35.56) (xy 157.48 35.56)
+			(xy 163.83 57.15) (xy 153.67 57.15)
 		)
 		(stroke
 			(width 0)
@@ -6630,7 +6632,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 24.13) (xy 146.05 24.13)
+			(xy 137.16 45.72) (xy 139.7 45.72)
 		)
 		(stroke
 			(width 0)
@@ -6700,7 +6702,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 24.13) (xy 149.86 24.13)
+			(xy 142.24 45.72) (xy 146.05 45.72)
 		)
 		(stroke
 			(width 0)
@@ -6920,16 +6922,6 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 63.5) (xy 157.48 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4dbbe2f1-0a81-493a-941e-0afc4e898c1b")
-	)
-	(wire
-		(pts
 			(xy 59.69 43.18) (xy 59.69 45.72)
 		)
 		(stroke
@@ -6960,7 +6952,7 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 34.29) (xy 167.64 35.56)
+			(xy 163.83 55.88) (xy 163.83 57.15)
 		)
 		(stroke
 			(width 0)
@@ -7050,16 +7042,6 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 66.04) (xy 148.59 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5dc7189e-4af1-478a-aae9-32a71ca60226")
-	)
-	(wire
-		(pts
 			(xy 67.31 30.48) (xy 73.66 30.48)
 		)
 		(stroke
@@ -7107,16 +7089,6 @@
 			(type default)
 		)
 		(uuid "62ee6a9a-3264-40fc-8df9-33b5e9480102")
-	)
-	(wire
-		(pts
-			(xy 167.64 67.31) (xy 157.48 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "634775cb-d0a3-4c2e-bf04-7b85343609e2")
 	)
 	(wire
 		(pts
@@ -7260,33 +7232,13 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 31.75) (xy 157.48 35.56)
+			(xy 153.67 53.34) (xy 153.67 57.15)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "7b5cbfa5-f242-489c-a423-a97177a83e76")
-	)
-	(wire
-		(pts
-			(xy 143.51 55.88) (xy 148.59 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7dc7dc12-a079-4c2f-bf3e-8d4ddecd420b")
-	)
-	(wire
-		(pts
-			(xy 148.59 67.31) (xy 157.48 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7f40bcaa-30a7-433a-80fd-fcd3f1d57514")
 	)
 	(wire
 		(pts
@@ -7297,26 +7249,6 @@
 			(type default)
 		)
 		(uuid "80a7e62f-d6f9-474c-9e94-3e5b00705cef")
-	)
-	(wire
-		(pts
-			(xy 167.64 55.88) (xy 167.64 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8244edd2-257d-4705-94d4-b332d5795d7d")
-	)
-	(wire
-		(pts
-			(xy 148.59 55.88) (xy 148.59 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "86971067-5070-45bc-a823-77a0b2d7ee53")
 	)
 	(wire
 		(pts
@@ -7340,16 +7272,6 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 55.88) (xy 148.59 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8a997646-2b7a-430c-a4b2-7d7a053aa732")
-	)
-	(wire
-		(pts
 			(xy 71.12 163.83) (xy 71.12 165.1)
 		)
 		(stroke
@@ -7357,16 +7279,6 @@
 			(type default)
 		)
 		(uuid "8c29ae2a-d4a3-45f9-9003-8bfb9321bea9")
-	)
-	(wire
-		(pts
-			(xy 167.64 66.04) (xy 167.64 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8f01ffef-f788-419c-80aa-3fe9f068b37c")
 	)
 	(wire
 		(pts
@@ -7480,16 +7392,6 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 55.88) (xy 167.64 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a4ff15af-55d9-439e-ae9c-b0e4f18f9b71")
-	)
-	(wire
-		(pts
 			(xy 137.16 100.33) (xy 139.7 100.33)
 		)
 		(stroke
@@ -7517,6 +7419,16 @@
 			(type default)
 		)
 		(uuid "a926191a-d2fb-4bac-ab32-dc01fb073d3d")
+	)
+	(wire
+		(pts
+			(xy 139.7 49.53) (xy 139.7 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab80a63e-39b5-4265-b619-dd37487f565e")
 	)
 	(wire
 		(pts
@@ -7570,7 +7482,7 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 24.13) (xy 167.64 26.67)
+			(xy 163.83 45.72) (xy 163.83 48.26)
 		)
 		(stroke
 			(width 0)
@@ -7770,16 +7682,6 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 55.88) (xy 172.72 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ca0c88eb-31fb-40d6-892b-298e062c40a6")
-	)
-	(wire
-		(pts
 			(xy 59.69 45.72) (xy 54.61 45.72)
 		)
 		(stroke
@@ -7800,7 +7702,7 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 24.13) (xy 172.72 24.13)
+			(xy 163.83 45.72) (xy 168.91 45.72)
 		)
 		(stroke
 			(width 0)
@@ -7840,7 +7742,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 90.17) (xy 139.7 92.71)
+			(xy 139.7 90.17) (xy 139.7 100.33)
 		)
 		(stroke
 			(width 0)
@@ -8000,16 +7902,6 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 97.79) (xy 139.7 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f793c5bf-809e-4867-85b0-1511a57bae39")
-	)
-	(wire
-		(pts
 			(xy 77.47 92.71) (xy 77.47 95.25)
 		)
 		(stroke
@@ -8158,17 +8050,17 @@
 		)
 		(uuid "1d7797c7-1d7f-4396-b2a5-2f9dd2bb1039")
 	)
-	(label "VBUS"
-		(at 143.51 55.88 180)
+	(label "Boot0"
+		(at 133.35 62.23 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 				(thickness 0.254)
 				(bold yes)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
-		(uuid "1e56cf5d-49a7-4e11-9aae-8ad7dc96e221")
+		(uuid "1e11a591-7137-46dc-b07f-575edb157601")
 	)
 	(label "LS_PA0"
 		(at 85.09 105.41 0)
@@ -8327,7 +8219,7 @@
 		(uuid "4f155d3f-425e-4490-bd21-fa1d2bb2d28f")
 	)
 	(label "5V"
-		(at 140.97 24.13 180)
+		(at 137.16 45.72 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8397,7 +8289,7 @@
 		(uuid "5f374312-75f8-4375-a6b9-fdd1bfe4587c")
 	)
 	(label "VDD"
-		(at 172.72 24.13 0)
+		(at 168.91 45.72 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8611,6 +8503,18 @@
 			(justify left bottom)
 		)
 		(uuid "91fbe624-248d-4b6a-b762-aebd401c34c6")
+	)
+	(label "VBUS"
+		(at 135.89 49.53 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify right bottom)
+		)
+		(uuid "928f7b09-cc18-47cd-b072-625a2a79eaf4")
 	)
 	(label "LS_PA1"
 		(at 85.09 107.95 0)
@@ -8925,18 +8829,6 @@
 		(uuid "d0cb0d1e-1130-48dc-900f-9306a919b118")
 	)
 	(label "VDD"
-		(at 172.72 55.88 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "d2084ed2-4337-4f4f-85de-76c495ccbe20")
-	)
-	(label "VDD"
 		(at 64.77 102.87 180)
 		(effects
 			(font
@@ -8947,18 +8839,6 @@
 			(justify right bottom)
 		)
 		(uuid "d475b0ba-8e66-497b-bbf5-b14a0e683c2d")
-	)
-	(label "Boot0"
-		(at 133.35 62.23 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "d4cbe41f-605a-4a67-a3f5-2862d1d622d2")
 	)
 	(label "USB_D+"
 		(at 59.69 43.18 0)
@@ -10046,7 +9926,7 @@
 	)
 	(symbol
 		(lib_id "Regulator_Linear:AMS1117-3.3")
-		(at 157.48 24.13 0)
+		(at 153.67 45.72 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10055,7 +9935,7 @@
 		(fields_autoplaced yes)
 		(uuid "37e1caac-83f2-4e01-b369-5e65c82cbd1d")
 		(property "Reference" "U2"
-			(at 157.48 17.78 0)
+			(at 153.67 39.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10063,7 +9943,7 @@
 			)
 		)
 		(property "Value" "AMS1117-3.3"
-			(at 157.48 20.32 0)
+			(at 153.67 41.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10071,7 +9951,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
-			(at 157.48 19.05 0)
+			(at 153.67 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10080,7 +9960,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.advanced-monolithic.com/pdf/ds1117.pdf"
-			(at 160.02 30.48 0)
+			(at 156.21 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10089,7 +9969,7 @@
 			)
 		)
 		(property "Description" "1A Low Dropout regulator, positive, 3.3V fixed output, SOT-223"
-			(at 157.48 24.13 0)
+			(at 153.67 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10321,7 +10201,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 157.48 35.56 0)
+		(at 153.67 57.15 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10330,7 +10210,7 @@
 		(fields_autoplaced yes)
 		(uuid "428d9fc8-552a-4a7e-8009-b3a4ebb9155f")
 		(property "Reference" "#PWR05"
-			(at 157.48 41.91 0)
+			(at 153.67 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10339,7 +10219,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 157.48 40.64 0)
+			(at 153.67 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10347,7 +10227,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 157.48 35.56 0)
+			(at 153.67 57.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10356,7 +10236,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 157.48 35.56 0)
+			(at 153.67 57.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10365,7 +10245,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 157.48 35.56 0)
+			(at 153.67 57.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10653,75 +10533,6 @@
 			(project "ENCODER_USB"
 				(path "/bdb321d5-db1b-4265-a7db-ae5245c88883"
 					(reference "R4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 148.59 62.23 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "48b33296-2c09-45ae-ab3b-16bbe6b4602e")
-		(property "Reference" "C17"
-			(at 143.51 64.77 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10u"
-			(at 142.494 62.484 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 149.5552 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 148.59 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 148.59 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "38b1269a-8bae-4b2d-a181-c2d05695d876")
-		)
-		(pin "1"
-			(uuid "7853ba98-bd61-4b8c-9fdb-77256db26cd7")
-		)
-		(instances
-			(project "ENCODER_USB"
-				(path "/bdb321d5-db1b-4265-a7db-ae5245c88883"
-					(reference "C17")
 					(unit 1)
 				)
 			)
@@ -12048,7 +11859,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 167.64 30.48 0)
+		(at 163.83 52.07 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -12057,7 +11868,7 @@
 		(fields_autoplaced yes)
 		(uuid "8028d051-684f-486a-a310-58d490b8b6d6")
 		(property "Reference" "C2"
-			(at 171.45 29.2099 0)
+			(at 167.64 50.7999 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12066,7 +11877,7 @@
 			)
 		)
 		(property "Value" "10u"
-			(at 171.45 31.7499 0)
+			(at 167.64 53.3399 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12075,7 +11886,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 168.6052 34.29 0)
+			(at 164.7952 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12084,7 +11895,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 167.64 30.48 0)
+			(at 163.83 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12093,7 +11904,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 167.64 30.48 0)
+			(at 163.83 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12578,7 +12389,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 146.05 30.48 0)
+		(at 142.24 52.07 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -12587,7 +12398,7 @@
 		(fields_autoplaced yes)
 		(uuid "8bb5dba5-dbeb-41c3-8e91-bf8b736a0067")
 		(property "Reference" "C1"
-			(at 149.86 29.2099 0)
+			(at 146.05 50.7999 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12596,7 +12407,7 @@
 			)
 		)
 		(property "Value" "10u"
-			(at 149.86 31.7499 0)
+			(at 146.05 53.3399 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12605,7 +12416,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 147.0152 34.29 0)
+			(at 143.2052 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12614,7 +12425,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 146.05 30.48 0)
+			(at 142.24 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12623,7 +12434,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 146.05 30.48 0)
+			(at 142.24 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12921,72 +12732,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 157.48 68.58 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "95d6a2d6-1e17-47d7-9389-360a8a4f21b9")
-		(property "Reference" "#PWR016"
-			(at 157.48 74.93 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 157.48 73.66 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 157.48 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 157.48 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 157.48 68.58 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "deca7560-e988-437c-8d53-592ef78c56ff")
-		)
-		(instances
-			(project "ENCODER_USB"
-				(path "/bdb321d5-db1b-4265-a7db-ae5245c88883"
-					(reference "#PWR016")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 91.44 62.23 270)
 		(unit 1)
@@ -13011,7 +12756,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_MEC_5GSH9"
+		(property "Footprint" "RESET:SW_TS09-63-25_CUD"
 			(at 96.52 62.23 0)
 			(effects
 				(font
@@ -13134,77 +12879,6 @@
 			(project ""
 				(path "/bdb321d5-db1b-4265-a7db-ae5245c88883"
 					(reference "U4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Regulator_Linear:AMS1117-3.3")
-		(at 157.48 55.88 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a0251d5c-3641-4e0d-b6a6-8d72e993c08d")
-		(property "Reference" "U6"
-			(at 157.48 49.53 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "AMS1117-3.3"
-			(at 157.48 52.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
-			(at 157.48 50.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "http://www.advanced-monolithic.com/pdf/ds1117.pdf"
-			(at 160.02 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "1A Low Dropout regulator, positive, 3.3V fixed output, SOT-223"
-			(at 157.48 55.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "349c70a9-816a-4d9f-8ee6-54c0fb2e2496")
-		)
-		(pin "3"
-			(uuid "c5886ed1-29dc-4c98-b345-7775a6058297")
-		)
-		(pin "1"
-			(uuid "d9298664-797a-45e5-bb43-5dce70b20292")
-		)
-		(instances
-			(project "ENCODER_USB"
-				(path "/bdb321d5-db1b-4265-a7db-ae5245c88883"
-					(reference "U6")
 					(unit 1)
 				)
 			)
@@ -13883,76 +13557,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:Polyfuse_Small")
-		(at 139.7 95.25 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "bad52c8c-e1ec-4e8c-a66e-501908e5d65f")
-		(property "Reference" "F2"
-			(at 130.048 93.218 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Polyfuse_Small"
-			(at 123.698 96.012 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Fuse:Fuse_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
-			(at 140.97 100.33 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 139.7 95.25 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resettable fuse, polymeric positive temperature coefficient, small symbol"
-			(at 139.7 95.25 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "63179587-895d-4cfa-8917-fa92b8d391fe")
-		)
-		(pin "1"
-			(uuid "7373bf72-746d-450e-9e3d-ddf5009a6054")
-		)
-		(instances
-			(project ""
-				(path "/bdb321d5-db1b-4265-a7db-ae5245c88883"
-					(reference "F2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 217.17 132.08 0)
 		(unit 1)
@@ -14529,7 +14133,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 222.25 31.496 0)
+			(at 222.758 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14918,76 +14522,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 167.64 62.23 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f697d6f0-adce-4c3c-b8a8-f396ad63f1aa")
-		(property "Reference" "C18"
-			(at 171.45 60.9599 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10u"
-			(at 171.45 63.4999 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 168.6052 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 167.64 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 167.64 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "b07ade0d-eea1-468f-a131-aca23dcf81ab")
-		)
-		(pin "1"
-			(uuid "3cb528a9-fa90-42c7-95d4-9c47c642b8d5")
-		)
-		(instances
-			(project "ENCODER_USB"
-				(path "/bdb321d5-db1b-4265-a7db-ae5245c88883"
-					(reference "C18")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R_US")
 		(at 281.94 134.62 0)
 		(unit 1)
@@ -15081,7 +14615,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical"
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical_SMD_Pin1Left"
 			(at 26.67 180.34 0)
 			(effects
 				(font
