@@ -6420,7 +6420,7 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 62.23) (xy 133.35 62.23)
+			(xy 123.19 63.5) (xy 125.73 63.5)
 		)
 		(stroke
 			(width 0)
@@ -7110,7 +7110,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 64.77) (xy 109.22 64.77)
+			(xy 102.87 66.04) (xy 101.6 66.04)
 		)
 		(stroke
 			(width 0)
@@ -7400,7 +7400,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 62.23) (xy 120.65 62.23)
+			(xy 115.57 63.5) (xy 113.03 63.5)
 		)
 		(stroke
 			(width 0)
@@ -7640,7 +7640,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 64.77) (xy 109.22 66.04)
+			(xy 101.6 66.04) (xy 101.6 67.31)
 		)
 		(stroke
 			(width 0)
@@ -8040,7 +8040,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 57.15) (xy 110.49 59.69)
+			(xy 102.87 58.42) (xy 102.87 60.96)
 		)
 		(stroke
 			(width 0)
@@ -8169,7 +8169,7 @@
 		(uuid "1d7797c7-1d7f-4396-b2a5-2f9dd2bb1039")
 	)
 	(label "Boot0"
-		(at 133.35 62.23 90)
+		(at 125.73 63.5 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8731,7 +8731,7 @@
 		(uuid "9dfdda61-1608-4626-8b56-25170df5c5b6")
 	)
 	(label "VDD"
-		(at 110.49 57.15 180)
+		(at 102.87 58.42 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9448,7 +9448,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_XH_B3B-XH-AM_1x03_P2.50mm_Vertical"
+		(property "Footprint" "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical"
 			(at 16.51 163.83 0)
 			(effects
 				(font
@@ -9771,7 +9771,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_SPDT")
-		(at 115.57 62.23 180)
+		(at 107.95 63.5 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9780,7 +9780,7 @@
 		(fields_autoplaced yes)
 		(uuid "314524d0-d41b-4811-8111-e690fdf4d01f")
 		(property "Reference" "SW1"
-			(at 115.57 53.34 0)
+			(at 107.95 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9788,15 +9788,15 @@
 			)
 		)
 		(property "Value" "SW_SPDT"
-			(at 115.57 55.88 0)
+			(at 107.95 57.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPDT_CK_JS102011SAQN"
-			(at 115.57 62.23 0)
+		(property "Footprint" "Button_Switch_THT:SW_Slide-03_Wuerth-WS-SLTV_10x2.5x6.4_P2.54mm"
+			(at 107.95 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9805,7 +9805,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 115.57 54.61 0)
+			(at 107.95 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9814,7 +9814,7 @@
 			)
 		)
 		(property "Description" "Switch, single pole double throw"
-			(at 115.57 62.23 0)
+			(at 107.95 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10139,7 +10139,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
 			(at 59.69 25.4 0)
 			(effects
 				(font
@@ -10454,7 +10454,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 109.22 66.04 0)
+		(at 101.6 67.31 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10463,7 +10463,7 @@
 		(fields_autoplaced yes)
 		(uuid "45fc1afe-4b16-4e74-8c33-a849c47a7fcd")
 		(property "Reference" "#PWR019"
-			(at 109.22 72.39 0)
+			(at 101.6 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10472,7 +10472,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 109.22 70.1731 0)
+			(at 101.6 71.4431 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10481,7 +10481,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 109.22 66.04 0)
+			(at 101.6 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10490,7 +10490,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 109.22 66.04 0)
+			(at 101.6 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10499,7 +10499,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 109.22 66.04 0)
+			(at 101.6 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11309,7 +11309,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical_SMD_Pin1Left"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical"
 			(at 129.54 36.83 0)
 			(effects
 				(font
@@ -12186,7 +12186,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_US")
-		(at 127 62.23 90)
+		(at 119.38 63.5 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -12195,7 +12195,7 @@
 		(fields_autoplaced yes)
 		(uuid "834db05e-8775-4833-b18e-86c7c2b53804")
 		(property "Reference" "R9"
-			(at 127 57.1967 90)
+			(at 119.38 58.4667 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12203,7 +12203,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 127 59.6209 90)
+			(at 119.38 60.8909 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12211,7 +12211,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 127.254 61.214 90)
+			(at 119.634 62.484 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12220,7 +12220,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 127 62.23 0)
+			(at 119.38 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12229,7 +12229,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 127 62.23 0)
+			(at 119.38 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13429,7 +13429,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
 			(at 110.49 24.13 0)
 			(effects
 				(font
@@ -14801,7 +14801,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical_SMD_Pin1Left"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x04_P2.54mm_Vertical"
 			(at 26.67 180.34 0)
 			(effects
 				(font
