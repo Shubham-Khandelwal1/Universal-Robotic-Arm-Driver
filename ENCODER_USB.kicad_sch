@@ -6980,7 +6980,7 @@
 	)
 	(wire
 		(pts
-			(xy 24.13 124.46) (xy 31.75 124.46)
+			(xy 24.13 124.46) (xy 34.29 124.46)
 		)
 		(stroke
 			(width 0)
@@ -7890,7 +7890,7 @@
 	)
 	(wire
 		(pts
-			(xy 24.13 127) (xy 31.75 127)
+			(xy 24.13 127) (xy 34.29 127)
 		)
 		(stroke
 			(width 0)
@@ -7990,7 +7990,7 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 129.54) (xy 31.75 129.54)
+			(xy 27.94 129.54) (xy 34.29 129.54)
 		)
 		(stroke
 			(width 0)
@@ -12644,16 +12644,16 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x03_Pin")
-		(at 36.83 127 180)
+		(at 39.37 127 0)
+		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "943c74e8-8c88-4976-b08d-aa9d9a6a5c7b")
 		(property "Reference" "J3"
-			(at 38.1 125.7299 0)
+			(at 40.64 128.2701 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12662,7 +12662,7 @@
 			)
 		)
 		(property "Value" "DYNAMIXEL"
-			(at 38.1 128.2699 0)
+			(at 40.64 125.7301 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12671,7 +12671,7 @@
 			)
 		)
 		(property "Footprint" "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical"
-			(at 36.83 127 0)
+			(at 39.37 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12680,7 +12680,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 36.83 127 0)
+			(at 39.37 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12689,7 +12689,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated"
-			(at 36.83 127 0)
+			(at 39.37 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
