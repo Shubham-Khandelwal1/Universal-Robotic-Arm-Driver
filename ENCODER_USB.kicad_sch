@@ -6295,6 +6295,16 @@
 		)
 		(uuid "75efe7da-e1d8-4f40-9853-20007af711ea")
 	)
+	(text "GIT CHECK\n"
+		(exclude_from_sim no)
+		(at 160.02 85.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "9f241369-505b-436b-bd65-05ea3a89e5a0")
+	)
 	(text "PINS ON THE PCB"
 		(exclude_from_sim no)
 		(at 21.336 115.316 0)
@@ -6612,10 +6622,6 @@
 		(uuid "3a3bde16-2709-413f-b94c-15e1589ed73a")
 	)
 	(no_connect
-		(at 176.53 73.66)
-		(uuid "5aa71a29-5ba4-4d40-be18-234fc589bfd2")
-	)
-	(no_connect
 		(at 154.94 127)
 		(uuid "6a6810e9-8e8a-4b99-9a11-d2eae5c441ee")
 	)
@@ -6650,6 +6656,10 @@
 	(no_connect
 		(at 119.38 172.72)
 		(uuid "b982c872-2d6f-4b7d-9a2d-c87a6f1b4e6f")
+	)
+	(no_connect
+		(at 180.975 76.2)
+		(uuid "c1c24a77-e7fc-4108-9c00-7f28ba5d9d52")
 	)
 	(no_connect
 		(at 154.94 147.32)
