@@ -1307,23 +1307,23 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
-			(property "Reference" "J"
-				(at 0 22.225 0)
+			(property "Reference" "J1"
+				(at 0 22.86 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-			(property "Value" "USB_C_Receptacle_USB2.0_16P"
-				(at 0 19.685 0)
+			(property "Value" "USB_C_Receptacle_USB2.0_14P"
+				(at 0 20.32 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "Connector_USB:USB_C_Receptacle_HCTL_HC-TYPE-C-16P-01A"
 				(at 3.81 0 0)
 				(effects
 					(font
@@ -1703,24 +1703,6 @@
 				(pin passive line
 					(at 0 -22.86 90)
 					(length 5.08)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -22.86 90)
-					(length 5.08)
 					(hide yes)
 					(name "GND"
 						(effects
@@ -1776,16 +1758,16 @@
 					)
 				)
 				(pin passive line
-					(at 15.24 15.24 180)
+					(at 0 -22.86 90)
 					(length 5.08)
-					(name "VBUS"
+					(name "GND"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "A4"
+					(number "GND"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1843,6 +1825,24 @@
 						)
 					)
 					(number "B9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 15.24 180)
+					(length 5.08)
+					(name "VBUS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "VBUS"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -6130,7 +6130,7 @@
 	)
 	(rectangle
 		(start 77.47 16.51)
-		(end 173.99 74.93)
+		(end 173.99 76.2)
 		(stroke
 			(width 0)
 			(type default)
@@ -6656,10 +6656,6 @@
 	(no_connect
 		(at 119.38 172.72)
 		(uuid "b982c872-2d6f-4b7d-9a2d-c87a6f1b4e6f")
-	)
-	(no_connect
-		(at 180.975 76.2)
-		(uuid "c1c24a77-e7fc-4108-9c00-7f28ba5d9d52")
 	)
 	(no_connect
 		(at 154.94 147.32)
@@ -12801,7 +12797,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_USB:USB_C_Receptacle_HCTL_HC-TYPE-C-16P-01A"
+		(property "Footprint" "usb c vikram bhaiya:USB-C-16P"
 			(at 38.1 40.64 0)
 			(effects
 				(font
@@ -12831,7 +12827,7 @@
 		(pin "B12"
 			(uuid "33dc63dc-215d-4ab5-a3d7-08a7e1d24d9a")
 		)
-		(pin "A1"
+		(pin "GND"
 			(uuid "20a93125-a722-48c1-8961-229bf7c41fc7")
 		)
 		(pin "B6"
@@ -12864,7 +12860,7 @@
 		(pin "A12"
 			(uuid "fd353eec-cb3e-423b-8c6c-76638cbe46cc")
 		)
-		(pin "A4"
+		(pin "VBUS"
 			(uuid "0cda5d7a-c7a7-43d2-b685-ddff00962adf")
 		)
 		(pin "A9"
