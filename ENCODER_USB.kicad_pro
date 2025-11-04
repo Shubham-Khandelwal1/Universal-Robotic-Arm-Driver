@@ -60,11 +60,19 @@
       ],
       "drc_exclusions": [
         [
+          "lib_footprint_mismatch|112936029|123430970|82bbf080-41f9-4f2c-a7b8-2e278eb61041|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
           "lib_footprint_mismatch|137416750|111600000|d9ad9fdc-86f2-42ae-83f6-a9b55bd39a02|00000000-0000-0000-0000-000000000000",
           ""
         ],
         [
           "lib_footprint_mismatch|153001000|111096000|66f67784-fb3a-49cb-bbc5-b8d6b480cf2d|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "lib_footprint_mismatch|158897970|77469029|f96bc4e1-6770-4d77-9c67-acb3ad2ee9a2|00000000-0000-0000-0000-000000000000",
           ""
         ]
       ],
@@ -752,7 +760,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "gerber/",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "",
