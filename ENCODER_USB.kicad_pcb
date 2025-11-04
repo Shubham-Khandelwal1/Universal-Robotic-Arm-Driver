@@ -8027,7 +8027,7 @@
 		(descr "Through hole straight pin header, 1x05, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x05 2.54mm single row")
 		(property "Reference" "DEBUG"
-			(at -0.02 -2.1631 90)
+			(at 0.014 -2.3081 90)
 			(layer "F.SilkS")
 			(uuid "7e3f2c00-a055-419d-9e41-5077806aa3e0")
 			(effects
@@ -9026,7 +9026,7 @@
 			(at 0.05 -0.32 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "65fc4d05-2bd0-4cf2-b1e8-510c6895b974")
+			(uuid "6cd0c03b-db36-491b-bb20-38b4365b75df")
 			(effects
 				(font
 					(size 0.6 0.6)
@@ -9038,7 +9038,7 @@
 			(at 0 5.85 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "65a9dec5-aa1e-4add-96a9-444d71ab50f4")
+			(uuid "a179fc90-bc53-45ac-94bd-f740b8fcc5b6")
 			(effects
 				(font
 					(size 1 1)
@@ -9050,7 +9050,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1044b6d2-1a36-4ac5-8e61-3cb8eecf8599")
+			(uuid "b825bc0a-9be8-4f16-9245-8c1fdefe40cb")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9062,7 +9062,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "be2cddc1-c3aa-469b-a7e3-808f80a1bc67")
+			(uuid "c3b5b5ef-aa5a-467d-914e-0160d0434fb5")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11553,7 +11553,7 @@
 		(descr "module CMS SOT223 4 pins")
 		(tags "CMS SOT")
 		(property "Reference" "5V TO 3.3V"
-			(at 0.04925 -3.9783 0)
+			(at -4.96275 0.5267 90)
 			(layer "B.SilkS")
 			(uuid "5adfb650-cd33-4e46-a30a-de7e779317a9")
 			(effects
@@ -12995,10 +12995,10 @@
 		(at 125.2342 99.6449 90)
 		(descr "TSSOP, 20 Pin (JEDEC MO-153 Var AC https://www.jedec.org/document_search?search_api_views_fulltext=MO-153), generated with kicad-footprint-generator ipc_gullwing_generator.py")
 		(tags "TSSOP SO")
-		(property "Reference" "U7"
-			(at 0 0 90)
+		(property "Reference" "LOGIC SHIFTER"
+			(at -0.5461 -4.2552 90)
 			(layer "B.SilkS")
-			(uuid "3f1ad430-5bd2-4f7f-a1da-d10c9a9523e1")
+			(uuid "6b420e1f-4cd4-469a-8ad8-b8885d8ad3c1")
 			(effects
 				(font
 					(size 0.6 0.6)
@@ -13010,7 +13010,7 @@
 		(property "Value" "TXS0108EPW"
 			(at 0 -4.2 90)
 			(layer "B.Fab")
-			(uuid "b602878c-2f6c-4ae0-9dab-1b83cf5d2b74")
+			(uuid "fb6c63bf-2bf4-4d6c-af8d-eb72fcd33a03")
 			(effects
 				(font
 					(size 1 1)
@@ -13023,7 +13023,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "34b0d585-df4b-4827-b644-b14fef6c7c27")
+			(uuid "c0925871-8ccb-4164-beae-52af6a5b4716")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13036,7 +13036,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "758a9c45-558b-43fd-b6f0-8fdec8d3500c")
+			(uuid "10e18a8f-bea2-48e2-944d-ac8129c46802")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14690,7 +14690,7 @@
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor handsolder")
 		(property "Reference" "C2"
-			(at -0.001 1.149 0)
+			(at -0.001 1.149 180)
 			(layer "B.SilkS")
 			(uuid "d09dc1b3-290f-4146-a770-b542c46d9783")
 			(effects
@@ -32352,6 +32352,16 @@
 		(uuid "f83b357d-efb3-42e2-9fa7-0e5df71e0cd2")
 	)
 	(gr_line
+		(start 141.793983 114.213)
+		(end 121.715983 114.213)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "B.SilkS")
+		(uuid "049a5350-83c5-4375-97a4-214ad099e9f6")
+	)
+	(gr_line
 		(start 143.75955 106.6192)
 		(end 143.25155 106.67)
 		(stroke
@@ -32380,6 +32390,26 @@
 		)
 		(layer "B.SilkS")
 		(uuid "0e98a217-81b9-42bf-a47b-8384345cb0ce")
+	)
+	(gr_line
+		(start 121.859983 111.098)
+		(end 121.715983 111.098)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "B.SilkS")
+		(uuid "1101b811-f310-4b04-a2ff-7c4ee9e97a7d")
+	)
+	(gr_line
+		(start 141.793983 111.098)
+		(end 141.793983 114.213)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "B.SilkS")
+		(uuid "12c3980e-0157-4fc6-a4d1-9682835afd60")
 	)
 	(gr_line
 		(start 143.09915 106.7462)
@@ -32462,6 +32492,16 @@
 		(uuid "5a591c16-7dd1-4ac4-9fa6-23d4579cf617")
 	)
 	(gr_line
+		(start 141.793983 111.098)
+		(end 141.793983 109.602)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "B.SilkS")
+		(uuid "6d606530-e02c-489c-96d3-30c97a83aed3")
+	)
+	(gr_line
 		(start 143.55635 106.0604)
 		(end 143.93735 106.7716)
 		(stroke
@@ -32470,6 +32510,16 @@
 		)
 		(layer "B.SilkS")
 		(uuid "800705dc-37ca-4616-909d-f72a392eb432")
+	)
+	(gr_line
+		(start 121.715983 109.602)
+		(end 141.793983 109.602)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "B.SilkS")
+		(uuid "812763aa-7d97-4f6e-8b7f-dd75d5da21fa")
 	)
 	(gr_line
 		(start 142.89595 106.8224)
@@ -32542,6 +32592,16 @@
 		(uuid "baaad9de-62c0-42f4-a096-fdbaae5776a8")
 	)
 	(gr_line
+		(start 121.859983 111.098)
+		(end 141.793983 111.098)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "B.SilkS")
+		(uuid "bc893bea-2730-49b6-88f9-d50270eb2a29")
+	)
+	(gr_line
 		(start 142.97215 106.797)
 		(end 143.55635 106.0604)
 		(stroke
@@ -32550,6 +32610,16 @@
 		)
 		(layer "B.SilkS")
 		(uuid "c72f3c4c-b793-434b-829b-8558cf694d03")
+	)
+	(gr_line
+		(start 121.715983 111.098)
+		(end 121.715983 109.602)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "B.SilkS")
+		(uuid "d08278d5-55c2-4c02-9808-c2c6ee31b1f3")
 	)
 	(gr_line
 		(start 143.63255 106.5684)
@@ -32590,6 +32660,16 @@
 		)
 		(layer "B.SilkS")
 		(uuid "fc0f4e9b-1ce1-4bab-8deb-0e625d069066")
+	)
+	(gr_line
+		(start 121.715983 114.213)
+		(end 121.715983 111.098)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "B.SilkS")
+		(uuid "feba4953-1d6e-4144-b77f-461c90902f04")
 	)
 	(gr_line
 		(start 156.866498 92.876102)
@@ -32661,6 +32741,17 @@
 		)
 		(layer "Edge.Cuts")
 		(uuid "940de6f3-7e77-43f5-9f0c-86694ebbe21d")
+	)
+	(gr_curve
+		(pts
+			(xy 157.044 88.662) (xy 174.025 78.527) (xy 161.666 57.112) (xy 147.987 81.438)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "996b072b-9b75-4479-978a-92f1e152e438")
 	)
 	(gr_line
 		(start 127.824449 119.831)
@@ -32803,7 +32894,7 @@
 		)
 	)
 	(gr_text "DUMMY PINS"
-		(at 156.165 98.8 90)
+		(at 156.181 98.985 90)
 		(layer "F.SilkS")
 		(uuid "5c3d8fb7-9dce-4094-8c94-dc154c648e2d")
 		(effects
@@ -32937,6 +33028,19 @@
 			(justify left bottom mirror)
 		)
 	)
+	(gr_text "DESIGNED BY : SHUBHAM KHANDELWAL\n               \n\nFIRMWARE BY : ADITHYA LINGA"
+		(at 122.394983 109.871 -180)
+		(layer "B.SilkS")
+		(uuid "a2745a24-c216-4b1f-8f08-b797d9a11298")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.15)
+				(bold yes)
+			)
+			(justify left bottom mirror)
+		)
+	)
 	(gr_text "PB12"
 		(at 148.15 102.838 180)
 		(layer "B.SilkS")
@@ -32945,6 +33049,19 @@
 			(font
 				(size 0.6 0.6)
 				(thickness 0.125)
+			)
+			(justify left bottom mirror)
+		)
+	)
+	(gr_text "RM 16"
+		(at 138.124 109.872 -180)
+		(layer "B.SilkS")
+		(uuid "a79c69a9-9666-4dbe-971d-8a9716417ee5")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.15)
+				(bold yes)
 			)
 			(justify left bottom mirror)
 		)
@@ -32969,6 +33086,19 @@
 			(font
 				(size 0.6 0.6)
 				(thickness 0.125)
+			)
+			(justify left bottom mirror)
+		)
+	)
+	(gr_text "PRASAD SHANMUKH PANJI"
+		(at 129.507983 111.46 -180)
+		(layer "B.SilkS")
+		(uuid "fdfafc18-c6a2-4b3d-8e77-df9403a9babe")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.15)
+				(bold yes)
 			)
 			(justify left bottom mirror)
 		)
@@ -41972,6 +42102,15 @@
 	(group ""
 		(uuid "4c9aa2a2-6078-4d26-8514-7847d9975cea")
 		(members "82bbf080-41f9-4f2c-a7b8-2e278eb61041" "f96bc4e1-6770-4d77-9c67-acb3ad2ee9a2")
+	)
+	(group ""
+		(uuid "120eb870-692d-4a87-99a1-3aeec62e97d6")
+		(members "049a5350-83c5-4375-97a4-214ad099e9f6" "1101b811-f310-4b04-a2ff-7c4ee9e97a7d"
+			"12c3980e-0157-4fc6-a4d1-9682835afd60" "6d606530-e02c-489c-96d3-30c97a83aed3"
+			"812763aa-7d97-4f6e-8b7f-dd75d5da21fa" "a2745a24-c216-4b1f-8f08-b797d9a11298"
+			"bc893bea-2730-49b6-88f9-d50270eb2a29" "d08278d5-55c2-4c02-9808-c2c6ee31b1f3"
+			"fdfafc18-c6a2-4b3d-8e77-df9403a9babe" "feba4953-1d6e-4144-b77f-461c90902f04"
+		)
 	)
 	(generated
 		(uuid "e26b8cc0-a694-4ffc-b53a-edb6e85366e8")
