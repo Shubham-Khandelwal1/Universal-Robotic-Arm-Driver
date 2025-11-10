@@ -6295,16 +6295,6 @@
 		)
 		(uuid "75efe7da-e1d8-4f40-9853-20007af711ea")
 	)
-	(text "GIT CHECK\n"
-		(exclude_from_sim no)
-		(at 160.02 85.09 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "9f241369-505b-436b-bd65-05ea3a89e5a0")
-	)
 	(text "PINS ON THE PCB"
 		(exclude_from_sim no)
 		(at 21.336 115.316 0)
@@ -6426,12 +6416,6 @@
 		(uuid "303d4964-ea66-4459-b676-b5ce95fe261d")
 	)
 	(junction
-		(at 139.7 100.33)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3d0639cd-2b3b-4c39-9407-dce7c4476e75")
-	)
-	(junction
 		(at 274.32 127)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6478,6 +6462,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "65bbae7e-b5a9-4aee-9432-bc00cef29418")
+	)
+	(junction
+		(at 139.7 100.33)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7737803c-b252-4443-8d88-b7a27c7d06a8")
 	)
 	(junction
 		(at 153.67 57.15)
@@ -6929,6 +6919,16 @@
 	)
 	(wire
 		(pts
+			(xy 163.195 88.9) (xy 163.195 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b0492a4-a850-45ea-add8-41c3a062419a")
+	)
+	(wire
+		(pts
 			(xy 269.24 114.3) (xy 281.94 114.3)
 		)
 		(stroke
@@ -7066,6 +7066,16 @@
 			(type default)
 		)
 		(uuid "28013191-c323-49cb-b6fe-a9f5ce61374b")
+	)
+	(wire
+		(pts
+			(xy 163.195 97.79) (xy 163.195 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ba0809e-92ae-410b-9799-51bf7b577f62")
 	)
 	(wire
 		(pts
@@ -7639,6 +7649,16 @@
 	)
 	(wire
 		(pts
+			(xy 139.7 97.79) (xy 139.7 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84e24e25-dba7-43b3-87aa-712504934f90")
+	)
+	(wire
+		(pts
 			(xy 33.02 104.14) (xy 41.91 104.14)
 		)
 		(stroke
@@ -8159,16 +8179,6 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 90.17) (xy 139.7 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dbf90758-c5aa-4135-9fc8-50cfaf765726")
-	)
-	(wire
-		(pts
 			(xy 281.94 138.43) (xy 281.94 142.24)
 		)
 		(stroke
@@ -8391,6 +8401,18 @@
 		)
 		(uuid "06f06224-c6bd-4c25-9733-668b1f2a504c")
 	)
+	(label "VDD_STM"
+		(at 163.195 100.33 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify right bottom)
+		)
+		(uuid "0cc22ae5-c804-47a8-9e96-8bf89d7c94f0")
+	)
 	(label "VBUS"
 		(at 82.55 90.17 90)
 		(effects
@@ -8415,7 +8437,7 @@
 		)
 		(uuid "0f129b35-069a-4b1f-bfec-f2947f185125")
 	)
-	(label "VDD"
+	(label "VDD_STM"
 		(at 226.06 24.13 0)
 		(effects
 			(font
@@ -8691,11 +8713,13 @@
 		)
 		(uuid "5767efcd-f020-4178-8a99-07072e1f385d")
 	)
-	(label "VDD"
+	(label "VDD_STM"
 		(at 259.08 22.86 0)
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
 			)
 			(justify left bottom)
 		)
@@ -9229,6 +9253,18 @@
 		)
 		(uuid "ce1caee9-0134-4cc6-8b29-aaac12519c96")
 	)
+	(label "VDD"
+		(at 163.195 88.9 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "cfa67589-8707-4a8b-941c-c587c44c7d98")
+	)
 	(label "Reset"
 		(at 119.38 109.22 180)
 		(effects
@@ -9325,6 +9361,18 @@
 		)
 		(uuid "dc6c549e-0b09-4147-984d-76f1ea39a8db")
 	)
+	(label "VDD_STM"
+		(at 139.7 97.79 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "dc747857-80df-4440-a9df-a9c045d6d9e0")
+	)
 	(label "SCL"
 		(at 119.38 152.4 180)
 		(effects
@@ -9420,18 +9468,6 @@
 			(justify right bottom)
 		)
 		(uuid "f4385b7b-0fc2-463c-8247-129c00d2d2f1")
-	)
-	(label "VDD"
-		(at 139.7 90.17 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "fbfe117f-cfd3-45c5-8358-2fc5b929a926")
 	)
 	(label "VDD"
 		(at 72.39 95.25 90)
@@ -12180,7 +12216,7 @@
 				)
 			)
 		)
-		(property "Value" "150"
+		(property "Value" "1k"
 			(at 88.9 158.75 90)
 			(effects
 				(font
@@ -13986,6 +14022,77 @@
 			(project ""
 				(path "/bdb321d5-db1b-4265-a7db-ae5245c88883"
 					(reference "#PWR012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Polyfuse_Small")
+		(at 163.195 95.25 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c52a79e0-8c6e-4f48-ad19-97e62e8b1190")
+		(property "Reference" "F2"
+			(at 165.1 93.9799 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Polyfuse_Small"
+			(at 165.1 96.5199 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Fuse:Fuse_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
+			(at 164.465 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 163.195 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resettable fuse, polymeric positive temperature coefficient, small symbol"
+			(at 163.195 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "97eedc78-3a6e-46ba-8641-91f3df93adf9")
+		)
+		(pin "2"
+			(uuid "eb13b7d2-6449-4a9d-ab8e-94e160d2ac0f")
+		)
+		(instances
+			(project ""
+				(path "/bdb321d5-db1b-4265-a7db-ae5245c88883"
+					(reference "F2")
 					(unit 1)
 				)
 			)
