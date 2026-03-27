@@ -6141,8 +6141,8 @@
 		(uuid 55e6543d-a542-49d8-a0b3-295174f4163d)
 	)
 	(rectangle
-		(start 57.15 82.55)
-		(end 93.98 143.51)
+		(start 56.515 82.55)
+		(end 93.345 143.51)
 		(stroke
 			(width 0)
 			(type default)
@@ -6261,7 +6261,7 @@
 	)
 	(text "LEVEL SHIFTER\n"
 		(exclude_from_sim no)
-		(at 64.262 80.772 0)
+		(at 63.627 80.772 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6512,7 +6512,7 @@
 		(uuid "98aa1ae1-80fd-4681-8c9b-5d4a7e2d9073")
 	)
 	(junction
-		(at 77.47 92.71)
+		(at 76.835 92.71)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9cf40dd4-f37e-4767-872e-77c99560a4a2")
@@ -6919,7 +6919,7 @@
 	)
 	(wire
 		(pts
-			(xy 163.195 88.9) (xy 163.195 92.71)
+			(xy 171.45 89.535) (xy 171.45 92.71)
 		)
 		(stroke
 			(width 0)
@@ -6959,7 +6959,7 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 92.71) (xy 77.47 92.71)
+			(xy 81.915 92.71) (xy 76.835 92.71)
 		)
 		(stroke
 			(width 0)
@@ -7069,7 +7069,7 @@
 	)
 	(wire
 		(pts
-			(xy 163.195 97.79) (xy 163.195 100.33)
+			(xy 171.45 97.79) (xy 171.45 100.965)
 		)
 		(stroke
 			(width 0)
@@ -7269,7 +7269,7 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 90.17) (xy 82.55 92.71)
+			(xy 81.915 90.17) (xy 81.915 92.71)
 		)
 		(stroke
 			(width 0)
@@ -7469,7 +7469,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 90.17) (xy 77.47 92.71)
+			(xy 76.835 90.17) (xy 76.835 92.71)
 		)
 		(stroke
 			(width 0)
@@ -7759,7 +7759,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 130.81) (xy 74.93 133.35)
+			(xy 74.295 130.81) (xy 74.295 133.35)
 		)
 		(stroke
 			(width 0)
@@ -8349,7 +8349,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 92.71) (xy 77.47 95.25)
+			(xy 76.835 92.71) (xy 76.835 95.25)
 		)
 		(stroke
 			(width 0)
@@ -8402,7 +8402,7 @@
 		(uuid "06f06224-c6bd-4c25-9733-668b1f2a504c")
 	)
 	(label "VDD_STM"
-		(at 163.195 100.33 270)
+		(at 171.45 100.965 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8414,7 +8414,7 @@
 		(uuid "0cc22ae5-c804-47a8-9e96-8bf89d7c94f0")
 	)
 	(label "VBUS"
-		(at 82.55 90.17 90)
+		(at 81.915 90.17 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8546,7 +8546,7 @@
 		(uuid "1e11a591-7137-46dc-b07f-575edb157601")
 	)
 	(label "LS_PA0"
-		(at 85.09 105.41 0)
+		(at 84.455 105.41 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8630,7 +8630,7 @@
 		(uuid "355163d4-e3be-4e93-bca2-19c64b4f51f9")
 	)
 	(label "PA4"
-		(at 64.77 110.49 180)
+		(at 64.135 110.49 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8666,7 +8666,7 @@
 		(uuid "3ae05b10-b200-49e7-b091-3a84143b20f6")
 	)
 	(label "LS_PA9"
-		(at 85.09 113.03 0)
+		(at 84.455 113.03 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8858,7 +8858,7 @@
 		(uuid "87c51b74-2b98-4e05-8e9a-93de93688b90")
 	)
 	(label "PA1"
-		(at 64.77 107.95 180)
+		(at 64.135 107.95 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8906,7 +8906,7 @@
 		(uuid "8db087c4-6725-4a47-85e9-a151b6ab4352")
 	)
 	(label "LS_PA4"
-		(at 85.09 110.49 0)
+		(at 84.455 110.49 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8966,7 +8966,7 @@
 		(uuid "928f7b09-cc18-47cd-b072-625a2a79eaf4")
 	)
 	(label "LS_PA1"
-		(at 85.09 107.95 0)
+		(at 84.455 107.95 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9002,7 +9002,7 @@
 		(uuid "981d2bca-79b1-4fb7-ba31-288cb93cc20e")
 	)
 	(label "5V"
-		(at 77.47 90.17 90)
+		(at 76.835 90.17 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9014,7 +9014,7 @@
 		(uuid "9a90c3f2-8839-47b7-9e67-8ac18e3ceaf7")
 	)
 	(label "PA9"
-		(at 64.77 113.03 180)
+		(at 64.135 113.03 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9254,7 +9254,7 @@
 		(uuid "ce1caee9-0134-4cc6-8b29-aaac12519c96")
 	)
 	(label "VDD"
-		(at 163.195 88.9 90)
+		(at 171.45 89.535 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9278,7 +9278,7 @@
 		(uuid "d0cb0d1e-1130-48dc-900f-9306a919b118")
 	)
 	(label "VDD"
-		(at 64.77 102.87 180)
+		(at 64.135 102.87 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9458,7 +9458,7 @@
 		(uuid "f404488d-d252-48e3-b6b6-befe2f4150cc")
 	)
 	(label "PA0"
-		(at 64.77 105.41 180)
+		(at 64.135 105.41 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9470,7 +9470,7 @@
 		(uuid "f4385b7b-0fc2-463c-8247-129c00d2d2f1")
 	)
 	(label "VDD"
-		(at 72.39 95.25 90)
+		(at 71.755 95.25 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9495,7 +9495,7 @@
 	)
 	(symbol
 		(lib_id "Logic_LevelTranslator:TXS0108EPW")
-		(at 74.93 113.03 0)
+		(at 74.295 113.03 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9504,7 +9504,7 @@
 		(fields_autoplaced yes)
 		(uuid "02db8726-66b6-47ff-a524-40b474f8ac3c")
 		(property "Reference" "U7"
-			(at 77.0733 130.81 0)
+			(at 76.4383 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9513,7 +9513,7 @@
 			)
 		)
 		(property "Value" "TXS0108EPW"
-			(at 77.0733 133.35 0)
+			(at 76.4383 133.35 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9522,7 +9522,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
-			(at 74.93 132.08 0)
+			(at 74.295 132.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9531,7 +9531,7 @@
 			)
 		)
 		(property "Datasheet" "www.ti.com/lit/ds/symlink/txs0108e.pdf"
-			(at 74.93 115.57 0)
+			(at 74.295 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9540,7 +9540,7 @@
 			)
 		)
 		(property "Description" "Bidirectional  level-shifting voltage translator, TSSOP-20"
-			(at 74.93 113.03 0)
+			(at 74.295 113.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11859,7 +11859,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 74.93 133.35 0)
+		(at 74.295 133.35 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -11868,7 +11868,7 @@
 		(fields_autoplaced yes)
 		(uuid "6aa6609d-65e6-490c-81a5-1feb581960b3")
 		(property "Reference" "#PWR022"
-			(at 74.93 139.7 0)
+			(at 74.295 139.7 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11877,7 +11877,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 74.93 138.43 0)
+			(at 74.295 138.43 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11885,7 +11885,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 74.93 133.35 0)
+			(at 74.295 133.35 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11894,7 +11894,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 74.93 133.35 0)
+			(at 74.295 133.35 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11903,7 +11903,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 74.93 133.35 0)
+			(at 74.295 133.35 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14029,7 +14029,7 @@
 	)
 	(symbol
 		(lib_id "Device:Polyfuse_Small")
-		(at 163.195 95.25 0)
+		(at 171.45 95.25 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -14038,7 +14038,7 @@
 		(fields_autoplaced yes)
 		(uuid "c52a79e0-8c6e-4f48-ad19-97e62e8b1190")
 		(property "Reference" "F2"
-			(at 165.1 93.9799 0)
+			(at 173.355 93.9799 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14047,7 +14047,7 @@
 			)
 		)
 		(property "Value" "Polyfuse_Small"
-			(at 165.1 96.5199 0)
+			(at 173.355 96.5199 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14056,7 +14056,7 @@
 			)
 		)
 		(property "Footprint" "Fuse:Fuse_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
-			(at 164.465 100.33 0)
+			(at 172.72 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14066,7 +14066,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 163.195 95.25 0)
+			(at 171.45 95.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14075,7 +14075,7 @@
 			)
 		)
 		(property "Description" "Resettable fuse, polymeric positive temperature coefficient, small symbol"
-			(at 163.195 95.25 0)
+			(at 171.45 95.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
